@@ -55,7 +55,7 @@ A complete step-by-step breakdown of the analytical methodology used in this pro
 </p>
 
 <p>
-<strong>→ <a href="https://github.com/IqraH01/Toxin-Analysis-/blob/main/Analysis%20Approach">Analysis Approach</a></strong>
+<strong>→ <a href="https://github.com/IqraH01/Toxin-Analysis-/blob/main/Analysis_Approach.md">Analysis Approach</a></strong>
 </p>
 
 <p>This document covers:</p>
