@@ -48,6 +48,27 @@ An exploratory data analysis (EDA) of the National River Toxin dataset, looking 
     </tr>
   </tbody>
 </table>
+<h2>Analysis Approach</h2>
+
+<p>
+A complete step-by-step breakdown of the analytical methodology used in this project is available here:
+</p>
+
+<p>
+<strong>→ <a href="https://github.com/IqraH01/Toxin-Analysis-/blob/main/Analysis%20Approach">Analysis Approach</a></strong>
+</p>
+
+<p>This document covers:</p>
+
+<ul>
+  <li>Data loading and cleaning process</li>
+  <li>Missing value handling strategy</li>
+  <li>Descriptive statistics and ranking of polluted river systems</li>
+  <li>Time-series visualization approach</li>
+  <li>Hypothesis testing (t-test) methodology and results</li>
+  <li>Linear regression analysis between pH and Lead</li>
+  <li>Key takeaways and interpretation of findings</li>
+</ul>
 <h2>Repository Contents</h2>
 <ul>
     <li><code>Toxin Analysis in River Systems.ipynb</code>: the full analysis notebook</li>
