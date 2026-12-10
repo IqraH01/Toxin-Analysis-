@@ -177,8 +177,10 @@ The results highlight the importance of continuous monitoring of heavy metal acc
 <h2>Repository Contents</h2>
 
 <ul>
-  <li><code>Toxin Analysis in River Systems.ipynb</code>: The full analysis notebook.</li>
-  <li><code>data/National_River_Toxin_Dataset_1.csv</code>: The dataset.</li>
+  <li><code>Toxin Analysis in River Systems.ipynb</code>: The full analysis notebook, including Python code, outputs and visualisations.</li>
+  <li><code>data/National_River_Toxin_Dataset_1.csv</code>: The dataset used for the analysis.</li>
+  <li><code>Analysis_Approach.md</code>: A step-by-step breakdown of the analysis, including data cleaning, calculations, visualisations, statistical testing and key findings.</li>
+  <li><code>Toxin Analysis in River Systems Breakdown.docx</code>: A Word document explaining the code used in the project, with a breakdown of the main sections and what each part does.</li>
 </ul>
 
 <h2>Connect With Me</h2>
